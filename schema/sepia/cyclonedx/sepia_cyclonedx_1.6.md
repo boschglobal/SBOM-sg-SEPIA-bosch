@@ -13,7 +13,7 @@ Required parameters declared by `sepia_cyclonedx_1.6.schema.json`.
 |              |              | group               |           |           |
 |              |              | purl                |           |           |
 |              | supplier     | name                |           |           |
-|              | tools        | components          |           |           |
+|              | tools        | components          |name           |           |
 |              | timestamp    |                    |           |           |
 |              | authors OR manufacturer | name       |           |           |
 | components   | name          |                    |           |           |
